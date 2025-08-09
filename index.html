@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResepKu - Tempat Berbagi Resep</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loading-animation">
+        <div class="loader">
+            <div class="spoon"></div>
+            <div class="fork"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo animate__animated animate__fadeInLeft">
+            <i class="fas fa-utensils"></i>
+            <span>ResepKu</span>
+        </div>
+        <ul class="nav-links animate__animated animate__fadeInDown">
+            <li><a href="index.html" class="active"><i class="fas fa-home"></i> Beranda</a></li>
+            <li><a href="pages/add-recipe.html"><i class="fas fa-plus-circle"></i> Tambah Resep</a></li>
+            <li><a href="#popular"><i class="fas fa-fire"></i> Populer</a></li>
+            <li><a href="#categories"><i class="fas fa-list"></i> Kategori</a></li>
+        </ul>
+        <div class="auth-buttons animate__animated animate__fadeInRight">
+            <a href="pages/login.html" class="btn-login"><i class="fas fa-sign-in-alt"></i> Masuk</a>
+            <a href="pages/register.html" class="btn-register"><i class="fas fa-user-plus"></i> Daftar</a>
+            <button id="theme-toggle" class="theme-toggle"><i class="fas fa-moon"></i></button>
+            <div class="language-selector">
+                <select id="language-select">
+                    <option value="id">ID</option>
+                    <option value="en">EN</option>
+                    <option value="es">ES</option>
+                    <option value="fr">FR</option>
+                </select>
+            </div>
+        </div>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero animate__animated animate__fadeIn">
+        <div class="hero-content">
+            <h1 class="hero-title">Temukan & Bagikan Resep Favoritmu</h1>
+            <p class="hero-subtitle">Bergabunglah dengan komunitas pecinta masakan terbesar di Indonesia</p>
+            <div class="hero-buttons">
+                <a href="pages/register.html" class="btn-primary">Mulai Sekarang</a>
+                <a href="#trending" class="btn-secondary">Lihat Resep Populer</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="images/hero-food.png" alt="Various Foods" class="floating">
+        </div>
+    </section>
+
+    <!-- Trending Recipes -->
+    <section id="trending" class="trending-section">
+        <h2 class="section-title animate__animated animate__fadeInUp">Resep Trending</h2>
+        <div class="trending-container">
+            <!-- Recipe cards will be loaded here by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section id="categories" class="categories-section">
+        <h2 class="section-title animate__animated animate__fadeInUp">Kategori</h2>
+        <div class="categories-container">
+            <div class="category-card animate__animated animate__fadeInUp animate__delay-1s">
+                <i class="fas fa-drumstick-bite"></i>
+                <h3>Daging</h3>
+            </div>
+            <div class="category-card animate__animated animate__fadeInUp animate__delay-2s">
+                <i class="fas fa-fish"></i>
+                <h3>Seafood</h3>
+            </div>
+            <div class="category-card animate__animated animate__fadeInUp animate__delay-3s">
+                <i class="fas fa-leaf"></i>
+                <h3>Vegetarian</h3>
+            </div>
+            <div class="category-card animate__animated animate__fadeInUp animate__delay-4s">
+                <i class="fas fa-birthday-cake"></i>
+                <h3>Dessert</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="stats-container">
+            <div class="stat-card animate__animated animate__fadeInLeft">
+                <h3 class="stat-number" data-count="1250">0</h3>
+                <p class="stat-title">Resep</p>
+            </div>
+            <div class="stat-card animate__animated animate__fadeInUp">
+                <h3 class="stat-number" data-count="8500">0</h3>
+                <p class="stat-title">Pengguna</p>
+            </div>
+            <div class="stat-card animate__animated animate__fadeInRight">
+                <h3 class="stat-number" data-count="32000">0</h3>
+                <p class="stat-title">Komentar</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section about">
+                <h3>Tentang ResepKu</h3>
+                <p>Tempat berbagi resep masakan dari seluruh Indonesia dan dunia. Bergabunglah dengan komunitas kami!</p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section links">
+                <h3>Link Cepat</h3>
+                <ul>
+                    <li><a href="#">Syarat & Ketentuan</a></li>
+                    <li><a href="#">Kebijakan Privasi</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#" id="report-bug">Laporkan Bug</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact">
+                <h3>Hubungi Kami</h3>
+                <p><i class="fas fa-envelope"></i> support@resepku.com</p>
+                <p><i class="fas fa-phone"></i> +62 123 4567 890</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2023 ResepKu | Dibuat dengan <i class="fas fa-heart"></i> untuk pecinta masakan
+        </div>
+    </footer>
+
+    <!-- Bug Report Modal -->
+    <div class="modal" id="bug-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Laporkan Bug</h2>
+            <form id="bug-report-form">
+                <div class="form-group">
+                    <label for="bug-email">Email Anda</label>
+                    <input type="email" id="bug-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="bug-subject">Subjek</label>
+                    <input type="text" id="bug-subject" required>
+                </div>
+                <div class="form-group">
+                    <label for="bug-description">Deskripsi Bug</label>
+                    <textarea id="bug-description" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Kirim Laporan</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/recipes.js"></script>
+    <script src="js/darkmode.js"></script>
+</body>
+</html>
